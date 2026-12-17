@@ -1,0 +1,4 @@
+ilur-news-corpus/
+*.7z
+armenian_word2vec.model*
+venv/
